@@ -1,0 +1,19 @@
+# Dependensi & Hasil Build
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# File Sistem macOS
+.DS_Store
+
+# Log
+logs
+*.log
+npm-debug.log*
+
+# Editor & Environment
+.vscode/*
+!.vscode/extensions.json
+.env
+.env.*
